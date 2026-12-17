@@ -142,6 +142,8 @@ adb shell pm uninstall --user 0 com.miui.daemon
 adb shell pm uninstall --user 0 com.miui.guardprovider
 ::小游戏服务
 adb shell pm uninstall --user 0 com.xiaomi.minigame
+::联通遥测服务
+adb shell pm uninstall --user 0 com.mobiletools.systemhelper
 
 echo.
 echo ==================================================
